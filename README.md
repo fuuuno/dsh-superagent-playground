@@ -1,2 +1,2 @@
-# dsh-superagent-playground
+# DSH Superagent Playground
 dsh-superagent test playground
